@@ -1,4 +1,4 @@
-# 📚 Book Store Management System
+# 📚 Book Store Management System Author_Aditya Goud
 
 A full-featured *Book Store Management System* built using JavaScript (Node.js + Express + MongoDB).  
 It allows users to browse, search, and purchase books, while admins can manage book inventory and sales efficiently.
